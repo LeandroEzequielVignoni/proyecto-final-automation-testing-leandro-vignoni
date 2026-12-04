@@ -1,0 +1,41 @@
+# Ejecuta todas las pruebas automatizadas en cada push y pull request.
+# Los reportes (HTML, log y capturas) quedan guardados como artefacto
+# descargable en la pestaña "Actions" del repositorio.
+
+name: Pruebas automatizadas
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:   # permite ejecutarlo a mano desde GitHub
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+
+      - name: Instalar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Ejecutar pruebas de UI y API
+        env:
+          HEADLESS: "1"
+        run: pytest
+
+      - name: Guardar reportes como artefacto
+        if: always()   # también cuando alguna prueba falla
+        uses: actions/upload-artifact@v4
+        with:
+          name: reportes-de-pruebas
+          path: reports/
+          retention-days: 30
