@@ -1,0 +1,35 @@
+{
+  "productos_a_comprar": [
+    "Sauce Labs Backpack",
+    "Sauce Labs Bike Light",
+    "Sauce Labs Bolt T-Shirt"
+  ],
+  "comprador_valido": {
+    "nombre": "Leandro",
+    "apellido": "Vignoni",
+    "codigo_postal": "1425"
+  },
+  "datos_invalidos": [
+    {
+      "caso": "sin_nombre",
+      "nombre": "",
+      "apellido": "Vignoni",
+      "codigo_postal": "1425",
+      "error_esperado": "First Name is required"
+    },
+    {
+      "caso": "sin_apellido",
+      "nombre": "Leandro",
+      "apellido": "",
+      "codigo_postal": "1425",
+      "error_esperado": "Last Name is required"
+    },
+    {
+      "caso": "sin_codigo_postal",
+      "nombre": "Leandro",
+      "apellido": "Vignoni",
+      "codigo_postal": "",
+      "error_esperado": "Postal Code is required"
+    }
+  ]
+}
