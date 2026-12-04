@@ -1,0 +1,544 @@
+2026-12-03 20:58:29 [INFO    ] framework: ======================================================================
+2026-12-03 20:58:29 [INFO    ] framework: INICIO DEL TEST: tests/api/test_posts.py::test_obtener_post_por_id
+2026-12-03 20:58:29 [INFO    ] utils.api_client: API -> GET https://jsonplaceholder.typicode.com/posts/1
+2026-12-03 20:58:29 [INFO    ] utils.api_client: API <- 200 OK (403 ms)
+2026-12-03 20:58:29 [DEBUG   ] utils.api_client: API    respuesta: {
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+}
+2026-12-03 20:58:29 [INFO    ] framework: RESULTADO: PASSED | test_obtener_post_por_id | 0.41 s
+2026-12-03 20:58:29 [INFO    ] framework: FIN DEL TEST: test_obtener_post_por_id
+2026-12-03 20:58:29 [INFO    ] framework: ======================================================================
+2026-12-03 20:58:29 [INFO    ] framework: INICIO DEL TEST: tests/api/test_posts.py::test_listar_todos_los_posts
+2026-12-03 20:58:29 [INFO    ] utils.api_client: API -> GET https://jsonplaceholder.typicode.com/posts
+2026-12-03 20:58:29 [INFO    ] utils.api_client: API <- 200 OK (60 ms)
+2026-12-03 20:58:29 [DEBUG   ] utils.api_client: API    respuesta: [
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+    "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+  },
+  {
+    "userId": 1,
+    "id": 2,
+    "title": "qui est esse",
+    "body": "est rerum tempore vitae\nsequi sint nihil reprehenderit dolor beatae ea dolores neque\nfugiat blanditiis voluptate p
+2026-12-03 20:58:29 [INFO    ] framework: RESULTADO: PASSED | test_listar_todos_los_posts | 0.07 s
+2026-12-03 20:58:29 [INFO    ] framework: FIN DEL TEST: test_listar_todos_los_posts
+2026-12-03 20:58:29 [INFO    ] framework: ======================================================================
+2026-12-03 20:58:29 [INFO    ] framework: INICIO DEL TEST: tests/api/test_posts.py::test_filtrar_posts_por_usuario
+2026-12-03 20:58:29 [INFO    ] utils.api_client: API -> GET https://jsonplaceholder.typicode.com/posts
+2026-12-03 20:58:29 [INFO    ] utils.api_client: API    parámetros: {'userId': 1}
+2026-12-03 20:58:29 [INFO    ] utils.api_client: API <- 200 OK (64 ms)
+2026-12-03 20:58:29 [DEBUG   ] utils.api_client: API    respuesta: [
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+    "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+  },
+  {
+    "userId": 1,
+    "id": 2,
+    "title": "qui est esse",
+    "body": "est rerum tempore vitae\nsequi sint nihil reprehenderit dolor beatae ea dolores neque\nfugiat blanditiis voluptate p
+2026-12-03 20:58:29 [INFO    ] framework: RESULTADO: PASSED | test_filtrar_posts_por_usuario | 0.07 s
+2026-12-03 20:58:29 [INFO    ] framework: FIN DEL TEST: test_filtrar_posts_por_usuario
+2026-12-03 20:58:29 [INFO    ] framework: ======================================================================
+2026-12-03 20:58:29 [INFO    ] framework: INICIO DEL TEST: tests/api/test_posts.py::test_obtener_post_inexistente
+2026-12-03 20:58:29 [INFO    ] utils.api_client: API -> GET https://jsonplaceholder.typicode.com/posts/99999
+2026-12-03 20:58:29 [INFO    ] utils.api_client: API <- 404 Not Found (63 ms)
+2026-12-03 20:58:29 [DEBUG   ] utils.api_client: API    respuesta: {}
+2026-12-03 20:58:29 [INFO    ] framework: RESULTADO: PASSED | test_obtener_post_inexistente | 0.06 s
+2026-12-03 20:58:29 [INFO    ] framework: FIN DEL TEST: test_obtener_post_inexistente
+2026-12-03 20:58:29 [INFO    ] framework: ======================================================================
+2026-12-03 20:58:29 [INFO    ] framework: INICIO DEL TEST: tests/api/test_posts.py::test_crear_post[post_simple]
+2026-12-03 20:58:29 [INFO    ] utils.api_client: API -> POST https://jsonplaceholder.typicode.com/posts
+2026-12-03 20:58:29 [INFO    ] utils.api_client: API    cuerpo: {"title": "Proyecto final de automatización", "body": "Post creado desde las pruebas automatizadas con Requests.", "userId": 1}
+2026-12-03 20:58:30 [INFO    ] utils.api_client: API <- 201 Created (193 ms)
+2026-12-03 20:58:30 [DEBUG   ] utils.api_client: API    respuesta: {
+  "title": "Proyecto final de automatización",
+  "body": "Post creado desde las pruebas automatizadas con Requests.",
+  "userId": 1,
+  "id": 101
+}
+2026-12-03 20:58:30 [INFO    ] framework: RESULTADO: PASSED | test_crear_post[post_simple] | 0.20 s
+2026-12-03 20:58:30 [INFO    ] framework: FIN DEL TEST: test_crear_post[post_simple]
+2026-12-03 20:58:30 [INFO    ] framework: ======================================================================
+2026-12-03 20:58:30 [INFO    ] framework: INICIO DEL TEST: tests/api/test_posts.py::test_crear_post[post_con_caracteres_especiales]
+2026-12-03 20:58:30 [INFO    ] utils.api_client: API -> POST https://jsonplaceholder.typicode.com/posts
+2026-12-03 20:58:30 [INFO    ] utils.api_client: API    cuerpo: {"title": "Ñandú, acentos y símbolos: áéíóú ¿? ¡! @#$%", "body": "Verifica que la API devuelva el texto sin alterarlo.", "userId": 5}
+2026-12-03 20:58:30 [INFO    ] utils.api_client: API <- 201 Created (195 ms)
+2026-12-03 20:58:30 [DEBUG   ] utils.api_client: API    respuesta: {
+  "title": "Ñandú, acentos y símbolos: áéíóú ¿? ¡! @#$%",
+  "body": "Verifica que la API devuelva el texto sin alterarlo.",
+  "userId": 5,
+  "id": 101
+}
+2026-12-03 20:58:30 [INFO    ] framework: RESULTADO: PASSED | test_crear_post[post_con_caracteres_especiales] | 0.20 s
+2026-12-03 20:58:30 [INFO    ] framework: FIN DEL TEST: test_crear_post[post_con_caracteres_especiales]
+2026-12-03 20:58:30 [INFO    ] framework: ======================================================================
+2026-12-03 20:58:30 [INFO    ] framework: INICIO DEL TEST: tests/api/test_posts.py::test_actualizar_post
+2026-12-03 20:58:30 [INFO    ] utils.api_client: API -> PUT https://jsonplaceholder.typicode.com/posts/1
+2026-12-03 20:58:30 [INFO    ] utils.api_client: API    cuerpo: {"id": 1, "title": "Título actualizado por la prueba", "body": "Contenido actualizado con PUT.", "userId": 1}
+2026-12-03 20:58:30 [INFO    ] utils.api_client: API <- 200 OK (447 ms)
+2026-12-03 20:58:30 [DEBUG   ] utils.api_client: API    respuesta: {
+  "id": 1,
+  "title": "Título actualizado por la prueba",
+  "body": "Contenido actualizado con PUT.",
+  "userId": 1
+}
+2026-12-03 20:58:30 [INFO    ] framework: RESULTADO: PASSED | test_actualizar_post | 0.45 s
+2026-12-03 20:58:30 [INFO    ] framework: FIN DEL TEST: test_actualizar_post
+2026-12-03 20:58:30 [INFO    ] framework: ======================================================================
+2026-12-03 20:58:30 [INFO    ] framework: INICIO DEL TEST: tests/api/test_posts.py::test_eliminar_post
+2026-12-03 20:58:30 [INFO    ] utils.api_client: API -> DELETE https://jsonplaceholder.typicode.com/posts/1
+2026-12-03 20:58:31 [INFO    ] utils.api_client: API <- 200 OK (192 ms)
+2026-12-03 20:58:31 [DEBUG   ] utils.api_client: API    respuesta: {}
+2026-12-03 20:58:31 [INFO    ] framework: RESULTADO: PASSED | test_eliminar_post | 0.19 s
+2026-12-03 20:58:31 [INFO    ] framework: FIN DEL TEST: test_eliminar_post
+2026-12-03 20:58:31 [INFO    ] framework: ======================================================================
+2026-12-03 20:58:31 [INFO    ] framework: INICIO DEL TEST: tests/api/test_usuarios.py::test_obtener_usuario_con_datos_anidados
+2026-12-03 20:58:31 [INFO    ] utils.api_client: API -> GET https://jsonplaceholder.typicode.com/users/1
+2026-12-03 20:58:31 [INFO    ] utils.api_client: API <- 200 OK (66 ms)
+2026-12-03 20:58:31 [DEBUG   ] utils.api_client: API    respuesta: {
+  "id": 1,
+  "name": "Leanne Graham",
+  "username": "Bret",
+  "email": "Sincere@april.biz",
+  "address": {
+    "street": "Kulas Light",
+    "suite": "Apt. 556",
+    "city": "Gwenborough",
+    "zipcode": "92998-3874",
+    "geo": {
+      "lat": "-37.3159",
+      "lng": "81.1496"
+    }
+  },
+  "phone": "1-770-736-8031 x56442",
+  "website": "hildegard.org",
+  "company": {
+    "name": "Romaguera-Crona",
+    "catchPhrase": "Multi-layered client-server neural-net",
+    "bs": "harness real-time e-marke
+2026-12-03 20:58:31 [INFO    ] framework: RESULTADO: PASSED | test_obtener_usuario_con_datos_anidados | 0.07 s
+2026-12-03 20:58:31 [INFO    ] framework: FIN DEL TEST: test_obtener_usuario_con_datos_anidados
+2026-12-03 20:58:31 [INFO    ] framework: ======================================================================
+2026-12-03 20:58:31 [INFO    ] framework: INICIO DEL TEST: tests/api/test_usuarios.py::test_obtener_usuario_inexistente
+2026-12-03 20:58:31 [INFO    ] utils.api_client: API -> GET https://jsonplaceholder.typicode.com/users/0
+2026-12-03 20:58:31 [INFO    ] utils.api_client: API <- 404 Not Found (201 ms)
+2026-12-03 20:58:31 [DEBUG   ] utils.api_client: API    respuesta: {}
+2026-12-03 20:58:31 [INFO    ] framework: RESULTADO: PASSED | test_obtener_usuario_inexistente | 0.20 s
+2026-12-03 20:58:31 [INFO    ] framework: FIN DEL TEST: test_obtener_usuario_inexistente
+2026-12-03 20:58:31 [INFO    ] framework: ======================================================================
+2026-12-03 20:58:31 [INFO    ] framework: INICIO DEL TEST: tests/api/test_usuarios.py::test_flujo_usuario_posts_comentarios
+2026-12-03 20:58:31 [INFO    ] utils.api_client: API -> GET https://jsonplaceholder.typicode.com/users
+2026-12-03 20:58:31 [INFO    ] utils.api_client: API <- 200 OK (168 ms)
+2026-12-03 20:58:31 [DEBUG   ] utils.api_client: API    respuesta: [
+  {
+    "id": 1,
+    "name": "Leanne Graham",
+    "username": "Bret",
+    "email": "Sincere@april.biz",
+    "address": {
+      "street": "Kulas Light",
+      "suite": "Apt. 556",
+      "city": "Gwenborough",
+      "zipcode": "92998-3874",
+      "geo": {
+        "lat": "-37.3159",
+        "lng": "81.1496"
+      }
+    },
+    "phone": "1-770-736-8031 x56442",
+    "website": "hildegard.org",
+    "company": {
+      "name": "Romaguera-Crona",
+      "catchPhrase": "Multi-layered client-server neural-
+2026-12-03 20:58:31 [INFO    ] tests.api.test_usuarios: Usuario elegido: Leanne Graham (id=1)
+2026-12-03 20:58:31 [INFO    ] utils.api_client: API -> GET https://jsonplaceholder.typicode.com/posts
+2026-12-03 20:58:31 [INFO    ] utils.api_client: API    parámetros: {'userId': 1}
+2026-12-03 20:58:31 [INFO    ] utils.api_client: API <- 200 OK (60 ms)
+2026-12-03 20:58:31 [DEBUG   ] utils.api_client: API    respuesta: [
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+    "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+  },
+  {
+    "userId": 1,
+    "id": 2,
+    "title": "qui est esse",
+    "body": "est rerum tempore vitae\nsequi sint nihil reprehenderit dolor beatae ea dolores neque\nfugiat blanditiis voluptate p
+2026-12-03 20:58:31 [INFO    ] tests.api.test_usuarios: Primer post del usuario: id=1
+2026-12-03 20:58:31 [INFO    ] utils.api_client: API -> GET https://jsonplaceholder.typicode.com/comments
+2026-12-03 20:58:31 [INFO    ] utils.api_client: API    parámetros: {'postId': 1}
+2026-12-03 20:58:31 [INFO    ] utils.api_client: API <- 200 OK (61 ms)
+2026-12-03 20:58:31 [DEBUG   ] utils.api_client: API    respuesta: [
+  {
+    "postId": 1,
+    "id": 1,
+    "name": "id labore ex et quam laborum",
+    "email": "Eliseo@gardner.biz",
+    "body": "laudantium enim quasi est quidem magnam voluptate ipsam eos\ntempora quo necessitatibus\ndolor quam autem quasi\nreiciendis et nam sapiente accusantium"
+  },
+  {
+    "postId": 1,
+    "id": 2,
+    "name": "quo vero reiciendis velit similique earum",
+    "email": "Jayne_Kuhic@sydney.com",
+    "body": "est natus enim nihil est dolore omnis voluptatem numquam\net omnis occa
+2026-12-03 20:58:31 [INFO    ] tests.api.test_usuarios: Comentarios encontrados: 5
+2026-12-03 20:58:31 [INFO    ] framework: RESULTADO: PASSED | test_flujo_usuario_posts_comentarios | 0.29 s
+2026-12-03 20:58:31 [INFO    ] framework: FIN DEL TEST: test_flujo_usuario_posts_comentarios
+2026-12-03 20:58:31 [INFO    ] framework: ======================================================================
+2026-12-03 20:58:31 [INFO    ] framework: INICIO DEL TEST: tests/api/test_usuarios.py::test_crear_post_para_usuario_existente
+2026-12-03 20:58:31 [INFO    ] utils.api_client: API -> GET https://jsonplaceholder.typicode.com/users/3
+2026-12-03 20:58:31 [INFO    ] utils.api_client: API <- 200 OK (62 ms)
+2026-12-03 20:58:31 [DEBUG   ] utils.api_client: API    respuesta: {
+  "id": 3,
+  "name": "Clementine Bauch",
+  "username": "Samantha",
+  "email": "Nathan@yesenia.net",
+  "address": {
+    "street": "Douglas Extension",
+    "suite": "Suite 847",
+    "city": "McKenziehaven",
+    "zipcode": "59590-4157",
+    "geo": {
+      "lat": "-68.6102",
+      "lng": "-47.0653"
+    }
+  },
+  "phone": "1-463-123-4447",
+  "website": "ramiro.info",
+  "company": {
+    "name": "Romaguera-Jacobson",
+    "catchPhrase": "Face to face bifurcated interface",
+    "bs": "e-enable strategic
+2026-12-03 20:58:31 [INFO    ] utils.api_client: API -> POST https://jsonplaceholder.typicode.com/posts
+2026-12-03 20:58:31 [INFO    ] utils.api_client: API    cuerpo: {"title": "Post de Samantha", "body": "Creado a partir de los datos de otra petición.", "userId": 3}
+2026-12-03 20:58:31 [INFO    ] utils.api_client: API <- 201 Created (194 ms)
+2026-12-03 20:58:31 [DEBUG   ] utils.api_client: API    respuesta: {
+  "title": "Post de Samantha",
+  "body": "Creado a partir de los datos de otra petición.",
+  "userId": 3,
+  "id": 101
+}
+2026-12-03 20:58:31 [INFO    ] framework: RESULTADO: PASSED | test_crear_post_para_usuario_existente | 0.26 s
+2026-12-03 20:58:31 [INFO    ] framework: FIN DEL TEST: test_crear_post_para_usuario_existente
+2026-12-03 20:58:31 [INFO    ] framework: ======================================================================
+2026-12-03 20:58:31 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_carrito.py::test_agregar_primer_producto_al_carrito
+2026-12-03 20:58:32 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:58:32 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:58:32 [INFO    ] pages.login_page: Iniciando sesión con el usuario 'standard_user'
+2026-12-03 20:58:32 [INFO    ] pages.base_page: Escribiendo 'standard_user' en user-name
+2026-12-03 20:58:32 [INFO    ] pages.base_page: Escribiendo 'secret_sauce' en password
+2026-12-03 20:58:32 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:58:33 [INFO    ] pages.inventory_page: Página de inventario cargada
+2026-12-03 20:58:33 [INFO    ] pages.inventory_page: Producto #1: Sauce Labs Backpack - $29.99
+2026-12-03 20:58:33 [INFO    ] pages.base_page: Click en 'Add to cart' de Sauce Labs Backpack
+2026-12-03 20:58:33 [INFO    ] pages.inventory_page: Producto agregado al carrito: Sauce Labs Backpack
+2026-12-03 20:58:33 [INFO    ] pages.base_page: Click en shopping_cart_link
+2026-12-03 20:58:33 [INFO    ] pages.cart_page: Productos en el carrito: ['Sauce Labs Backpack']
+2026-12-03 20:58:33 [INFO    ] framework: RESULTADO: PASSED | test_agregar_primer_producto_al_carrito | 0.23 s
+2026-12-03 20:58:36 [INFO    ] framework: FIN DEL TEST: test_agregar_primer_producto_al_carrito
+2026-12-03 20:58:36 [INFO    ] framework: ======================================================================
+2026-12-03 20:58:36 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_carrito.py::test_agregar_varios_productos
+2026-12-03 20:58:37 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:58:37 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:58:37 [INFO    ] pages.login_page: Iniciando sesión con el usuario 'standard_user'
+2026-12-03 20:58:37 [INFO    ] pages.base_page: Escribiendo 'standard_user' en user-name
+2026-12-03 20:58:37 [INFO    ] pages.base_page: Escribiendo 'secret_sauce' en password
+2026-12-03 20:58:37 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:58:37 [INFO    ] pages.inventory_page: Página de inventario cargada
+2026-12-03 20:58:37 [INFO    ] pages.base_page: Click en 'Add to cart' de Sauce Labs Backpack
+2026-12-03 20:58:37 [INFO    ] pages.inventory_page: Producto agregado al carrito: Sauce Labs Backpack
+2026-12-03 20:58:37 [INFO    ] pages.base_page: Click en 'Add to cart' de Sauce Labs Bike Light
+2026-12-03 20:58:38 [INFO    ] pages.inventory_page: Producto agregado al carrito: Sauce Labs Bike Light
+2026-12-03 20:58:38 [INFO    ] pages.base_page: Click en 'Add to cart' de Sauce Labs Bolt T-Shirt
+2026-12-03 20:58:38 [INFO    ] pages.inventory_page: Producto agregado al carrito: Sauce Labs Bolt T-Shirt
+2026-12-03 20:58:38 [INFO    ] pages.base_page: Click en shopping_cart_link
+2026-12-03 20:58:38 [INFO    ] pages.cart_page: Productos en el carrito: ['Sauce Labs Backpack', 'Sauce Labs Bike Light', 'Sauce Labs Bolt T-Shirt']
+2026-12-03 20:58:38 [INFO    ] framework: RESULTADO: PASSED | test_agregar_varios_productos | 0.25 s
+2026-12-03 20:58:40 [INFO    ] framework: FIN DEL TEST: test_agregar_varios_productos
+2026-12-03 20:58:40 [INFO    ] framework: ======================================================================
+2026-12-03 20:58:40 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_carrito.py::test_quitar_producto_del_carrito
+2026-12-03 20:58:41 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:58:41 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:58:41 [INFO    ] pages.login_page: Iniciando sesión con el usuario 'standard_user'
+2026-12-03 20:58:41 [INFO    ] pages.base_page: Escribiendo 'standard_user' en user-name
+2026-12-03 20:58:41 [INFO    ] pages.base_page: Escribiendo 'secret_sauce' en password
+2026-12-03 20:58:41 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:58:42 [INFO    ] pages.inventory_page: Página de inventario cargada
+2026-12-03 20:58:42 [INFO    ] pages.base_page: Click en 'Add to cart' de Sauce Labs Backpack
+2026-12-03 20:58:42 [INFO    ] pages.inventory_page: Producto agregado al carrito: Sauce Labs Backpack
+2026-12-03 20:58:42 [INFO    ] pages.base_page: Click en 'Add to cart' de Sauce Labs Bike Light
+2026-12-03 20:58:42 [INFO    ] pages.inventory_page: Producto agregado al carrito: Sauce Labs Bike Light
+2026-12-03 20:58:42 [INFO    ] pages.base_page: Click en shopping_cart_link
+2026-12-03 20:58:42 [INFO    ] pages.base_page: Click en 'Remove' de Sauce Labs Backpack en el carrito
+2026-12-03 20:58:42 [INFO    ] pages.cart_page: Productos en el carrito: ['Sauce Labs Bike Light']
+2026-12-03 20:58:42 [INFO    ] pages.cart_page: Producto eliminado del carrito: Sauce Labs Backpack
+2026-12-03 20:58:42 [INFO    ] pages.cart_page: Productos en el carrito: ['Sauce Labs Bike Light']
+2026-12-03 20:58:42 [INFO    ] framework: RESULTADO: PASSED | test_quitar_producto_del_carrito | 0.27 s
+2026-12-03 20:58:44 [INFO    ] framework: FIN DEL TEST: test_quitar_producto_del_carrito
+2026-12-03 20:58:44 [INFO    ] framework: ======================================================================
+2026-12-03 20:58:44 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_checkout.py::test_compra_completa
+2026-12-03 20:58:45 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:58:45 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:58:45 [INFO    ] pages.login_page: Iniciando sesión con el usuario 'standard_user'
+2026-12-03 20:58:45 [INFO    ] pages.base_page: Escribiendo 'standard_user' en user-name
+2026-12-03 20:58:45 [INFO    ] pages.base_page: Escribiendo 'secret_sauce' en password
+2026-12-03 20:58:45 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:58:45 [INFO    ] pages.inventory_page: Página de inventario cargada
+2026-12-03 20:58:45 [INFO    ] pages.base_page: Click en 'Add to cart' de Sauce Labs Backpack
+2026-12-03 20:58:45 [INFO    ] pages.inventory_page: Producto agregado al carrito: Sauce Labs Backpack
+2026-12-03 20:58:45 [INFO    ] pages.base_page: Click en 'Add to cart' de Sauce Labs Bike Light
+2026-12-03 20:58:46 [INFO    ] pages.inventory_page: Producto agregado al carrito: Sauce Labs Bike Light
+2026-12-03 20:58:46 [INFO    ] pages.base_page: Click en 'Add to cart' de Sauce Labs Bolt T-Shirt
+2026-12-03 20:58:46 [INFO    ] pages.inventory_page: Producto agregado al carrito: Sauce Labs Bolt T-Shirt
+2026-12-03 20:58:46 [INFO    ] pages.base_page: Click en shopping_cart_link
+2026-12-03 20:58:46 [INFO    ] pages.base_page: Click en checkout
+2026-12-03 20:58:46 [INFO    ] pages.checkout_pages: Completando datos de envío: Leandro Vignoni (1425)
+2026-12-03 20:58:46 [INFO    ] pages.base_page: Escribiendo 'Leandro' en first-name
+2026-12-03 20:58:46 [INFO    ] pages.base_page: Escribiendo 'Vignoni' en last-name
+2026-12-03 20:58:46 [INFO    ] pages.base_page: Escribiendo '1425' en postal-code
+2026-12-03 20:58:46 [INFO    ] pages.base_page: Click en continue
+2026-12-03 20:58:46 [INFO    ] tests.ui.test_checkout: Subtotal: $55.97 | Impuesto: $4.48 | Total: $60.45
+2026-12-03 20:58:46 [INFO    ] pages.base_page: Click en finish
+2026-12-03 20:58:46 [INFO    ] pages.checkout_pages: Compra finalizada
+2026-12-03 20:58:46 [INFO    ] framework: RESULTADO: PASSED | test_compra_completa | 0.58 s
+2026-12-03 20:58:48 [INFO    ] framework: FIN DEL TEST: test_compra_completa
+2026-12-03 20:58:48 [INFO    ] framework: ======================================================================
+2026-12-03 20:58:48 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_checkout.py::test_checkout_con_datos_incompletos[sin_nombre]
+2026-12-03 20:58:49 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:58:49 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:58:49 [INFO    ] pages.login_page: Iniciando sesión con el usuario 'standard_user'
+2026-12-03 20:58:49 [INFO    ] pages.base_page: Escribiendo 'standard_user' en user-name
+2026-12-03 20:58:49 [INFO    ] pages.base_page: Escribiendo 'secret_sauce' en password
+2026-12-03 20:58:49 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:58:50 [INFO    ] pages.inventory_page: Página de inventario cargada
+2026-12-03 20:58:50 [INFO    ] pages.base_page: Click en 'Add to cart' de Sauce Labs Backpack
+2026-12-03 20:58:50 [INFO    ] pages.inventory_page: Producto agregado al carrito: Sauce Labs Backpack
+2026-12-03 20:58:50 [INFO    ] pages.base_page: Click en shopping_cart_link
+2026-12-03 20:58:50 [INFO    ] pages.base_page: Click en checkout
+2026-12-03 20:58:50 [INFO    ] pages.checkout_pages: Completando datos de envío:  Vignoni (1425)
+2026-12-03 20:58:50 [INFO    ] pages.base_page: Escribiendo '' en first-name
+2026-12-03 20:58:50 [INFO    ] pages.base_page: Escribiendo 'Vignoni' en last-name
+2026-12-03 20:58:50 [INFO    ] pages.base_page: Escribiendo '1425' en postal-code
+2026-12-03 20:58:50 [INFO    ] pages.base_page: Click en continue
+2026-12-03 20:58:50 [INFO    ] pages.checkout_pages: Mensaje de error mostrado: Error: First Name is required
+2026-12-03 20:58:50 [INFO    ] framework: RESULTADO: PASSED | test_checkout_con_datos_incompletos[sin_nombre] | 0.30 s
+2026-12-03 20:58:52 [INFO    ] framework: FIN DEL TEST: test_checkout_con_datos_incompletos[sin_nombre]
+2026-12-03 20:58:52 [INFO    ] framework: ======================================================================
+2026-12-03 20:58:52 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_checkout.py::test_checkout_con_datos_incompletos[sin_apellido]
+2026-12-03 20:58:53 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:58:53 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:58:53 [INFO    ] pages.login_page: Iniciando sesión con el usuario 'standard_user'
+2026-12-03 20:58:53 [INFO    ] pages.base_page: Escribiendo 'standard_user' en user-name
+2026-12-03 20:58:53 [INFO    ] pages.base_page: Escribiendo 'secret_sauce' en password
+2026-12-03 20:58:53 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:58:54 [INFO    ] pages.inventory_page: Página de inventario cargada
+2026-12-03 20:58:54 [INFO    ] pages.base_page: Click en 'Add to cart' de Sauce Labs Backpack
+2026-12-03 20:58:54 [INFO    ] pages.inventory_page: Producto agregado al carrito: Sauce Labs Backpack
+2026-12-03 20:58:54 [INFO    ] pages.base_page: Click en shopping_cart_link
+2026-12-03 20:58:54 [INFO    ] pages.base_page: Click en checkout
+2026-12-03 20:58:54 [INFO    ] pages.checkout_pages: Completando datos de envío: Leandro  (1425)
+2026-12-03 20:58:54 [INFO    ] pages.base_page: Escribiendo 'Leandro' en first-name
+2026-12-03 20:58:54 [INFO    ] pages.base_page: Escribiendo '' en last-name
+2026-12-03 20:58:54 [INFO    ] pages.base_page: Escribiendo '1425' en postal-code
+2026-12-03 20:58:54 [INFO    ] pages.base_page: Click en continue
+2026-12-03 20:58:54 [INFO    ] pages.checkout_pages: Mensaje de error mostrado: Error: Last Name is required
+2026-12-03 20:58:54 [INFO    ] framework: RESULTADO: PASSED | test_checkout_con_datos_incompletos[sin_apellido] | 0.30 s
+2026-12-03 20:58:57 [INFO    ] framework: FIN DEL TEST: test_checkout_con_datos_incompletos[sin_apellido]
+2026-12-03 20:58:57 [INFO    ] framework: ======================================================================
+2026-12-03 20:58:57 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_checkout.py::test_checkout_con_datos_incompletos[sin_codigo_postal]
+2026-12-03 20:58:57 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:58:57 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:58:58 [INFO    ] pages.login_page: Iniciando sesión con el usuario 'standard_user'
+2026-12-03 20:58:58 [INFO    ] pages.base_page: Escribiendo 'standard_user' en user-name
+2026-12-03 20:58:58 [INFO    ] pages.base_page: Escribiendo 'secret_sauce' en password
+2026-12-03 20:58:58 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:58:58 [INFO    ] pages.inventory_page: Página de inventario cargada
+2026-12-03 20:58:58 [INFO    ] pages.base_page: Click en 'Add to cart' de Sauce Labs Backpack
+2026-12-03 20:58:58 [INFO    ] pages.inventory_page: Producto agregado al carrito: Sauce Labs Backpack
+2026-12-03 20:58:58 [INFO    ] pages.base_page: Click en shopping_cart_link
+2026-12-03 20:58:58 [INFO    ] pages.base_page: Click en checkout
+2026-12-03 20:58:58 [INFO    ] pages.checkout_pages: Completando datos de envío: Leandro Vignoni ()
+2026-12-03 20:58:58 [INFO    ] pages.base_page: Escribiendo 'Leandro' en first-name
+2026-12-03 20:58:58 [INFO    ] pages.base_page: Escribiendo 'Vignoni' en last-name
+2026-12-03 20:58:58 [INFO    ] pages.base_page: Escribiendo '' en postal-code
+2026-12-03 20:58:58 [INFO    ] pages.base_page: Click en continue
+2026-12-03 20:58:59 [INFO    ] pages.checkout_pages: Mensaje de error mostrado: Error: Postal Code is required
+2026-12-03 20:58:59 [INFO    ] framework: RESULTADO: PASSED | test_checkout_con_datos_incompletos[sin_codigo_postal] | 0.29 s
+2026-12-03 20:59:01 [INFO    ] framework: FIN DEL TEST: test_checkout_con_datos_incompletos[sin_codigo_postal]
+2026-12-03 20:59:01 [INFO    ] framework: ======================================================================
+2026-12-03 20:59:01 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_inventario.py::test_catalogo_y_elementos_de_la_interfaz
+2026-12-03 20:59:02 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:59:02 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:59:02 [INFO    ] pages.login_page: Iniciando sesión con el usuario 'standard_user'
+2026-12-03 20:59:02 [INFO    ] pages.base_page: Escribiendo 'standard_user' en user-name
+2026-12-03 20:59:02 [INFO    ] pages.base_page: Escribiendo 'secret_sauce' en password
+2026-12-03 20:59:02 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:59:03 [INFO    ] pages.inventory_page: Página de inventario cargada
+2026-12-03 20:59:03 [INFO    ] tests.ui.test_inventario: Cantidad de productos visibles: 6
+2026-12-03 20:59:03 [INFO    ] pages.inventory_page: Producto #1: Sauce Labs Backpack - $29.99
+2026-12-03 20:59:03 [INFO    ] framework: RESULTADO: PASSED | test_catalogo_y_elementos_de_la_interfaz | 0.14 s
+2026-12-03 20:59:05 [INFO    ] framework: FIN DEL TEST: test_catalogo_y_elementos_de_la_interfaz
+2026-12-03 20:59:05 [INFO    ] framework: ======================================================================
+2026-12-03 20:59:05 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_inventario.py::test_ordenar_productos[nombre_az]
+2026-12-03 20:59:06 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:59:06 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:59:06 [INFO    ] pages.login_page: Iniciando sesión con el usuario 'standard_user'
+2026-12-03 20:59:06 [INFO    ] pages.base_page: Escribiendo 'standard_user' en user-name
+2026-12-03 20:59:06 [INFO    ] pages.base_page: Escribiendo 'secret_sauce' en password
+2026-12-03 20:59:06 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:59:07 [INFO    ] pages.inventory_page: Página de inventario cargada
+2026-12-03 20:59:07 [INFO    ] pages.inventory_page: Productos ordenados por 'az'
+2026-12-03 20:59:07 [INFO    ] tests.ui.test_inventario: Orden obtenido (nombre A-Z): ['Sauce Labs Backpack', 'Sauce Labs Bike Light', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Fleece Jacket', 'Sauce Labs Onesie', 'Test.allTheThings() T-Shirt (Red)']
+2026-12-03 20:59:07 [INFO    ] framework: RESULTADO: PASSED | test_ordenar_productos[nombre_az] | 0.07 s
+2026-12-03 20:59:09 [INFO    ] framework: FIN DEL TEST: test_ordenar_productos[nombre_az]
+2026-12-03 20:59:09 [INFO    ] framework: ======================================================================
+2026-12-03 20:59:09 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_inventario.py::test_ordenar_productos[nombre_za]
+2026-12-03 20:59:10 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:59:10 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:59:10 [INFO    ] pages.login_page: Iniciando sesión con el usuario 'standard_user'
+2026-12-03 20:59:10 [INFO    ] pages.base_page: Escribiendo 'standard_user' en user-name
+2026-12-03 20:59:10 [INFO    ] pages.base_page: Escribiendo 'secret_sauce' en password
+2026-12-03 20:59:10 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:59:11 [INFO    ] pages.inventory_page: Página de inventario cargada
+2026-12-03 20:59:11 [INFO    ] pages.inventory_page: Productos ordenados por 'za'
+2026-12-03 20:59:11 [INFO    ] tests.ui.test_inventario: Orden obtenido (nombre Z-A): ['Test.allTheThings() T-Shirt (Red)', 'Sauce Labs Onesie', 'Sauce Labs Fleece Jacket', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Bike Light', 'Sauce Labs Backpack']
+2026-12-03 20:59:11 [INFO    ] framework: RESULTADO: PASSED | test_ordenar_productos[nombre_za] | 0.10 s
+2026-12-03 20:59:13 [INFO    ] framework: FIN DEL TEST: test_ordenar_productos[nombre_za]
+2026-12-03 20:59:13 [INFO    ] framework: ======================================================================
+2026-12-03 20:59:13 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_inventario.py::test_ordenar_productos[precio_asc]
+2026-12-03 20:59:14 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:59:14 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:59:14 [INFO    ] pages.login_page: Iniciando sesión con el usuario 'standard_user'
+2026-12-03 20:59:14 [INFO    ] pages.base_page: Escribiendo 'standard_user' en user-name
+2026-12-03 20:59:14 [INFO    ] pages.base_page: Escribiendo 'secret_sauce' en password
+2026-12-03 20:59:14 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:59:14 [INFO    ] pages.inventory_page: Página de inventario cargada
+2026-12-03 20:59:14 [INFO    ] pages.inventory_page: Productos ordenados por 'lohi'
+2026-12-03 20:59:14 [INFO    ] tests.ui.test_inventario: Orden obtenido (precio menor a mayor): [7.99, 9.99, 15.99, 15.99, 29.99, 49.99]
+2026-12-03 20:59:14 [INFO    ] framework: RESULTADO: PASSED | test_ordenar_productos[precio_asc] | 0.11 s
+2026-12-03 20:59:17 [INFO    ] framework: FIN DEL TEST: test_ordenar_productos[precio_asc]
+2026-12-03 20:59:17 [INFO    ] framework: ======================================================================
+2026-12-03 20:59:17 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_inventario.py::test_ordenar_productos[precio_desc]
+2026-12-03 20:59:17 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:59:17 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:59:18 [INFO    ] pages.login_page: Iniciando sesión con el usuario 'standard_user'
+2026-12-03 20:59:18 [INFO    ] pages.base_page: Escribiendo 'standard_user' en user-name
+2026-12-03 20:59:18 [INFO    ] pages.base_page: Escribiendo 'secret_sauce' en password
+2026-12-03 20:59:18 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:59:18 [INFO    ] pages.inventory_page: Página de inventario cargada
+2026-12-03 20:59:18 [INFO    ] pages.inventory_page: Productos ordenados por 'hilo'
+2026-12-03 20:59:18 [INFO    ] tests.ui.test_inventario: Orden obtenido (precio mayor a menor): [49.99, 29.99, 15.99, 15.99, 9.99, 7.99]
+2026-12-03 20:59:18 [INFO    ] framework: RESULTADO: PASSED | test_ordenar_productos[precio_desc] | 0.09 s
+2026-12-03 20:59:21 [INFO    ] framework: FIN DEL TEST: test_ordenar_productos[precio_desc]
+2026-12-03 20:59:21 [INFO    ] framework: ======================================================================
+2026-12-03 20:59:21 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_inventario.py::test_imagenes_distintas_por_producto_problem_user
+2026-12-03 20:59:21 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:59:21 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:59:22 [INFO    ] pages.login_page: Iniciando sesión con el usuario 'problem_user'
+2026-12-03 20:59:22 [INFO    ] pages.base_page: Escribiendo 'problem_user' en user-name
+2026-12-03 20:59:22 [INFO    ] pages.base_page: Escribiendo 'secret_sauce' en password
+2026-12-03 20:59:22 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:59:22 [INFO    ] pages.inventory_page: Página de inventario cargada
+2026-12-03 20:59:22 [INFO    ] tests.ui.test_inventario: Imágenes de los productos: ['https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg', 'https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg', 'https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg', 'https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg', 'https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg', 'https://www.saucedemo.com/assets/sl-404-Cq1a9k9X.jpg']
+2026-12-03 20:59:22 [ERROR   ] framework: Captura de pantalla guardada: C:\Users\leaca\OneDrive\Documentos\proyecto-final-automation-testing-leandro-vignoni\reports\screenshots\test_imagenes_distintas_por_producto_problem_user_BUG_CONOCIDO_2026-12-03_20-59-22.png
+2026-12-03 20:59:22 [INFO    ] framework: RESULTADO: FALLA ESPERADA (defecto conocido) | test_imagenes_distintas_por_producto_problem_user | 0.71 s
+2026-12-03 20:59:25 [INFO    ] framework: FIN DEL TEST: test_imagenes_distintas_por_producto_problem_user
+2026-12-03 20:59:25 [INFO    ] framework: ======================================================================
+2026-12-03 20:59:25 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_login.py::test_login[usuario_estandar]
+2026-12-03 20:59:25 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:59:25 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:59:26 [INFO    ] pages.login_page: Iniciando sesión con el usuario 'standard_user'
+2026-12-03 20:59:26 [INFO    ] pages.base_page: Escribiendo 'standard_user' en user-name
+2026-12-03 20:59:26 [INFO    ] pages.base_page: Escribiendo 'secret_sauce' en password
+2026-12-03 20:59:26 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:59:26 [INFO    ] pages.inventory_page: Página de inventario cargada
+2026-12-03 20:59:26 [INFO    ] framework: RESULTADO: PASSED | test_login[usuario_estandar] | 0.24 s
+2026-12-03 20:59:28 [INFO    ] framework: FIN DEL TEST: test_login[usuario_estandar]
+2026-12-03 20:59:28 [INFO    ] framework: ======================================================================
+2026-12-03 20:59:28 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_login.py::test_login[usuario_con_demora]
+2026-12-03 20:59:29 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:59:29 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:59:29 [INFO    ] pages.login_page: Iniciando sesión con el usuario 'performance_glitch_user'
+2026-12-03 20:59:29 [INFO    ] pages.base_page: Escribiendo 'performance_glitch_user' en user-name
+2026-12-03 20:59:29 [INFO    ] pages.base_page: Escribiendo 'secret_sauce' en password
+2026-12-03 20:59:29 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:59:34 [INFO    ] pages.inventory_page: Página de inventario cargada
+2026-12-03 20:59:35 [INFO    ] framework: RESULTADO: PASSED | test_login[usuario_con_demora] | 5.28 s
+2026-12-03 20:59:37 [INFO    ] framework: FIN DEL TEST: test_login[usuario_con_demora]
+2026-12-03 20:59:37 [INFO    ] framework: ======================================================================
+2026-12-03 20:59:37 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_login.py::test_login[usuario_bloqueado]
+2026-12-03 20:59:38 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:59:38 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:59:38 [INFO    ] pages.login_page: Iniciando sesión con el usuario 'locked_out_user'
+2026-12-03 20:59:38 [INFO    ] pages.base_page: Escribiendo 'locked_out_user' en user-name
+2026-12-03 20:59:38 [INFO    ] pages.base_page: Escribiendo 'secret_sauce' en password
+2026-12-03 20:59:38 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:59:38 [INFO    ] pages.login_page: Mensaje de error mostrado: Epic sadface: Sorry, this user has been locked out.
+2026-12-03 20:59:38 [INFO    ] framework: RESULTADO: PASSED | test_login[usuario_bloqueado] | 0.18 s
+2026-12-03 20:59:40 [INFO    ] framework: FIN DEL TEST: test_login[usuario_bloqueado]
+2026-12-03 20:59:40 [INFO    ] framework: ======================================================================
+2026-12-03 20:59:40 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_login.py::test_login[password_incorrecta]
+2026-12-03 20:59:41 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:59:41 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:59:41 [INFO    ] pages.login_page: Iniciando sesión con el usuario 'standard_user'
+2026-12-03 20:59:41 [INFO    ] pages.base_page: Escribiendo 'standard_user' en user-name
+2026-12-03 20:59:41 [INFO    ] pages.base_page: Escribiendo 'clave_incorrecta' en password
+2026-12-03 20:59:41 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:59:41 [INFO    ] pages.login_page: Mensaje de error mostrado: Epic sadface: Username and password do not match any user in this service
+2026-12-03 20:59:41 [INFO    ] framework: RESULTADO: PASSED | test_login[password_incorrecta] | 0.18 s
+2026-12-03 20:59:44 [INFO    ] framework: FIN DEL TEST: test_login[password_incorrecta]
+2026-12-03 20:59:44 [INFO    ] framework: ======================================================================
+2026-12-03 20:59:44 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_login.py::test_login[usuario_vacio]
+2026-12-03 20:59:44 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:59:44 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:59:44 [INFO    ] pages.login_page: Iniciando sesión con el usuario ''
+2026-12-03 20:59:44 [INFO    ] pages.base_page: Escribiendo '' en user-name
+2026-12-03 20:59:44 [INFO    ] pages.base_page: Escribiendo 'secret_sauce' en password
+2026-12-03 20:59:44 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:59:45 [INFO    ] pages.login_page: Mensaje de error mostrado: Epic sadface: Username is required
+2026-12-03 20:59:45 [INFO    ] framework: RESULTADO: PASSED | test_login[usuario_vacio] | 0.15 s
+2026-12-03 20:59:47 [INFO    ] framework: FIN DEL TEST: test_login[usuario_vacio]
+2026-12-03 20:59:47 [INFO    ] framework: ======================================================================
+2026-12-03 20:59:47 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_login.py::test_login[password_vacia]
+2026-12-03 20:59:48 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:59:48 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:59:48 [INFO    ] pages.login_page: Iniciando sesión con el usuario 'standard_user'
+2026-12-03 20:59:48 [INFO    ] pages.base_page: Escribiendo 'standard_user' en user-name
+2026-12-03 20:59:48 [INFO    ] pages.base_page: Escribiendo '' en password
+2026-12-03 20:59:48 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:59:48 [INFO    ] pages.login_page: Mensaje de error mostrado: Epic sadface: Password is required
+2026-12-03 20:59:48 [INFO    ] framework: RESULTADO: PASSED | test_login[password_vacia] | 0.15 s
+2026-12-03 20:59:50 [INFO    ] framework: FIN DEL TEST: test_login[password_vacia]
+2026-12-03 20:59:50 [INFO    ] framework: ======================================================================
+2026-12-03 20:59:50 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_login.py::test_logout
+2026-12-03 20:59:51 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:59:51 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/
+2026-12-03 20:59:51 [INFO    ] pages.login_page: Iniciando sesión con el usuario 'standard_user'
+2026-12-03 20:59:51 [INFO    ] pages.base_page: Escribiendo 'standard_user' en user-name
+2026-12-03 20:59:51 [INFO    ] pages.base_page: Escribiendo 'secret_sauce' en password
+2026-12-03 20:59:51 [INFO    ] pages.base_page: Click en login-button
+2026-12-03 20:59:52 [INFO    ] pages.inventory_page: Página de inventario cargada
+2026-12-03 20:59:52 [INFO    ] pages.base_page: Click en react-burger-menu-btn
+2026-12-03 20:59:52 [INFO    ] pages.base_page: Click en logout_sidebar_link
+2026-12-03 20:59:52 [INFO    ] pages.header_component: Sesión cerrada
+2026-12-03 20:59:52 [INFO    ] framework: RESULTADO: PASSED | test_logout | 0.60 s
+2026-12-03 20:59:55 [INFO    ] framework: FIN DEL TEST: test_logout
+2026-12-03 20:59:55 [INFO    ] framework: ======================================================================
+2026-12-03 20:59:55 [INFO    ] framework: INICIO DEL TEST: tests/ui/test_login.py::test_inventario_protegido_sin_sesion
+2026-12-03 20:59:55 [INFO    ] utils.driver_factory: Navegador iniciado: chrome (headless=False)
+2026-12-03 20:59:55 [INFO    ] pages.base_page: Abriendo https://www.saucedemo.com/inventory.html
+2026-12-03 20:59:56 [INFO    ] pages.login_page: Mensaje de error mostrado: Epic sadface: You can only access '/inventory.html' when you are logged in.
+2026-12-03 20:59:56 [INFO    ] framework: RESULTADO: PASSED | test_inventario_protegido_sin_sesion | 0.59 s
+2026-12-03 20:59:58 [INFO    ] framework: FIN DEL TEST: test_inventario_protegido_sin_sesion
