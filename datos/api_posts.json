@@ -1,0 +1,23 @@
+{
+  "nuevos_posts": [
+    {
+      "caso": "post_simple",
+      "title": "Proyecto final de automatización",
+      "body": "Post creado desde las pruebas automatizadas con Requests.",
+      "userId": 1
+    },
+    {
+      "caso": "post_con_caracteres_especiales",
+      "title": "Ñandú, acentos y símbolos: áéíóú ¿? ¡! @#$%",
+      "body": "Verifica que la API devuelva el texto sin alterarlo.",
+      "userId": 5
+    }
+  ],
+  "post_actualizado": {
+    "id": 1,
+    "title": "Título actualizado por la prueba",
+    "body": "Contenido actualizado con PUT.",
+    "userId": 1
+  },
+  "id_inexistente": 99999
+}

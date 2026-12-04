@@ -1,0 +1,10 @@
+{
+  "estandar": {
+    "usuario": "standard_user",
+    "password": "secret_sauce"
+  },
+  "con_problemas": {
+    "usuario": "problem_user",
+    "password": "secret_sauce"
+  }
+}
